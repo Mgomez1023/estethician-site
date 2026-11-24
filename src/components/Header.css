@@ -1,0 +1,111 @@
+.site-header {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  padding-top: env(safe-area-inset-top, 0px);
+}
+
+.site-header__inner {
+  display: flex;
+  align-items: center;
+  gap: var(--space-6);
+  min-height: 5.5rem;
+}
+
+.site-header__brand img {
+  height: 3.75rem;
+  width: auto;
+  mix-blend-mode: multiply; /* hides the logo's white background until a transparent export arrives */
+}
+
+.site-nav {
+  margin-left: auto;
+}
+
+.site-nav ul {
+  display: flex;
+  gap: var(--space-6);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.site-nav a {
+  font-size: 1rem;
+  text-decoration: none;
+}
+
+.site-nav a:hover {
+  text-decoration: underline;
+}
+
+.site-header__menu {
+  display: none;
+}
+
+@media (max-width: 53.75rem) {
+  .site-header__inner {
+    gap: var(--space-3);
+    min-height: 4.25rem;
+  }
+
+  .site-header__brand img {
+    height: 2.75rem;
+  }
+
+  .site-header__book {
+    margin-left: auto;
+    min-height: 2.5rem;
+    padding: 0.5rem 1.1rem;
+    font-size: 0.9375rem;
+  }
+
+  .site-header__menu {
+    display: grid;
+    place-items: center;
+    width: 2.75rem;
+    height: 2.75rem;
+    padding: 0;
+    border: 0;
+    border-radius: 50%;
+    background: transparent;
+    color: var(--ink);
+    cursor: pointer;
+  }
+
+  .site-header__menu-icon {
+    width: 1.375rem;
+    height: 0.625rem;
+    border-top: 1.5px solid currentColor;
+    border-bottom: 1.5px solid currentColor;
+  }
+
+  .site-nav {
+    position: absolute;
+    top: 100%;
+    left: var(--gutter-left);
+    right: var(--gutter-right);
+    margin: 0;
+    padding: var(--space-4) var(--space-5);
+    border-radius: 1.5rem;
+    background: var(--cream);
+    box-shadow: var(--shadow-soft);
+    z-index: 20;
+  }
+
+  .site-nav[data-open='false'] {
+    display: none;
+  }
+
+  .site-nav ul {
+    flex-direction: column;
+    gap: 0;
+  }
+
+  .site-nav a {
+    display: block;
+    padding: var(--space-3) 0;
+    font-size: 1.0625rem;
+  }
+}

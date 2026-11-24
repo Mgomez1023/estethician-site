@@ -1,0 +1,26 @@
+/*
+  FONT SWAP POINT. This is the only file to change when she picks a hero concept.
+  Replace the @import line and the :root block with the matching preset below.
+
+  Active (interim): concept A, Cormorant Garamond + Catamaran (the CLAUDE.md baseline).
+  Not locked until she picks.
+
+  Preset B (Fairy dust):
+    @import url('https://fonts.googleapis.com/css2?family=Italiana&family=Jost:wght@400;500&display=swap');
+    --font-display: 'Italiana', 'Didot', Georgia, serif;
+    --font-display-weight: 400;
+    --font-body: 'Jost', 'Futura', 'Century Gothic', system-ui, sans-serif;
+
+  Preset C (Now booking):
+    @import url('https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400;1,6..96,400&family=Hanken+Grotesk:wght@400;500&display=swap');
+    --font-display: 'Bodoni Moda', 'Didot', 'Bodoni 72', Georgia, serif;
+    --font-display-weight: 400;
+    --font-body: 'Hanken Grotesk', 'Helvetica Neue', Arial, sans-serif;
+*/
+@import url('https://fonts.googleapis.com/css2?family=Catamaran:wght@400;500;600&family=Cormorant+Garamond:wght@300;400&display=swap');
+
+:root {
+  --font-display: 'Cormorant Garamond', Garamond, Georgia, serif;
+  --font-display-weight: 300;
+  --font-body: 'Catamaran', 'Segoe UI', system-ui, sans-serif;
+}
