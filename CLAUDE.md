@@ -5,7 +5,7 @@ Production site for Skin Fairy Co., a solo esthetics brand. Owner of the code: M
 ## Stack and commands
 - Default: Vite + React + plain CSS (same as the portfolio) unless Martin says otherwise.
 - `npm run dev`, `npm run build`. Run `npm run build` at the end of every pass.
-- Hosting is Vercel. Work on a branch, never commit or push `main`. Small commits.
+- Hosting is Vercel. Work directly on `main` (Martin's choice, Dec 2026). Small commits. Pushing `main` deploys to production, so ask before every push.
 - Dependencies: allowed are Lenis (smooth scroll) and ONE animation library (GSAP + ScrollTrigger, or Motion). Propose which and why before installing. Nothing else without asking.
 
 ## Brand tokens (define once in :root, no other colors anywhere)
