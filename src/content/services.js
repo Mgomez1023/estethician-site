@@ -28,18 +28,18 @@ export const serviceGroups = [
     id: 'tooth-gems',
     name: 'Tooth gems',
     items: [
-      { id: 'tooth-gem-basic', name: 'Basic', ...ph },
-      { id: 'tooth-gem-model', name: 'Model', ...ph },
-      { id: 'tooth-gem-complex', name: 'Complex', ...ph },
+      { id: 'tooth-gem-single', name: 'Single Gem', price: '$50', duration: '30 minutes', description: 'One single round Swarovski Crystal.' },
+      { id: 'tooth-gem-double', name: 'Double Gem', price: '$85', duration: '40 minutes', description: 'Two single Round Swarovski in any color and size of your choice' },
+      { id: 'tooth-gem-butterfly', name: 'Butterfly/Flower Gem', price: '$100', duration: '40 minutes', description: 'In any size or color of your liking.' },
+      { id: 'tooth-gem-custom', name: 'Complex Gem', price: '$120', duration: '40 minutes', description: 'A customized tooth gem design featuring multiple gems, creative patterns, and unique placements for a personalized sparkle.'}
     ],
   },
   {
     id: 'waxing',
     name: 'Waxing',
     items: [
-      { id: 'wax-underarm', name: 'Underarm', ...ph },
-      { id: 'wax-lip', name: 'Lip', ...ph },
-      { id: 'wax-eyebrows', name: 'Eyebrows', ...ph },
+      { id: 'wax-underarm', name: 'Underarm', price: '$20', duration: '20 minutes', description: 'A quick and effective wax that removes unwanted underarm hair, leaving skin smooth and soft.' },
+      { id: 'wax-lip', name: 'Lip', price: '$10', duration: '10 minutes', description: 'A quick and effective wax that removes unwanted underarm hair, leaving skin smooth and soft.' },
     ],
   },
 ]
