@@ -1,0 +1,66 @@
+:root {
+  /* Brand colors: the only colors on the site. Mix them, never add new ones. */
+  --sage: #788560;       /* large type, shapes, decoration (3.5:1 on cream: never small text) */
+  --sage-light: #C9D9B0; /* washes, section tints, button fills */
+  --blush: #E9A9B8;      /* soft accent, sparkles (decoration only) */
+  --cream: #F6F3E4;      /* page background */
+  --stone: #A39E9B;      /* hairlines, quiet UI (decoration only) */
+  --ink: #2F3B2A;        /* all text: 10.6:1 on cream, 7.9:1 on sage-light */
+
+  /* Washes (token mixes only) */
+  --wash-top: color-mix(in srgb, var(--sage-light) 72%, var(--cream));
+  --wash-low: color-mix(in srgb, var(--sage-light) 48%, var(--cream));
+  --wash-soft: color-mix(in srgb, var(--sage-light) 30%, var(--cream));
+  --hairline: color-mix(in srgb, var(--stone) 60%, transparent);
+  --shadow-soft: 0 30px 60px -40px color-mix(in srgb, var(--ink) 45%, transparent);
+
+  /* Type scale (classic 14 / 18 / 21 / 24 / 36 / 60 / 72 steps, fluid at the top) */
+  --text-sm: 0.875rem;
+  --text-base: 1.1875rem; /* 19px: Jost has a smaller x-height than the old Catamaran */
+  --text-md: 1.3125rem;
+  --text-lg: 1.5rem;
+  --text-xl: clamp(1.875rem, 1.45rem + 1.6vw, 2.25rem);
+  --text-2xl: clamp(2.5rem, 1.6rem + 3.4vw, 3.75rem);
+  --text-3xl: clamp(2.875rem, 1.6rem + 5vw, 4.5rem);
+  --leading-body: 1.65;
+  --leading-display: 1.05;
+  --measure: 62ch;
+
+  /* Space */
+  --space-1: 0.25rem;
+  --space-2: 0.5rem;
+  --space-3: 0.75rem;
+  --space-4: 1rem;
+  --space-5: 1.5rem;
+  --space-6: 2rem;
+  --space-7: 3rem;
+  --space-8: 4rem;
+  --space-9: 6rem;
+  --section-pad: clamp(4rem, 3rem + 6vw, 9rem);
+  --content-max: 75rem;
+  --gutter-left: max(1rem, env(safe-area-inset-left, 0px));
+  --gutter-right: max(1rem, env(safe-area-inset-right, 0px));
+  --gutter-wide: clamp(1rem, 4vw, 4.5rem);
+
+  /* Shape: arches everywhere */
+  --radius-arch: 1000px 1000px 0 0;  /* semicircle top on any box narrower than tall */
+  --radius-card: 1000px 1000px 1.5rem 1.5rem;
+  --radius-pill: 999px;
+  --arch-sheet-rise: clamp(4.5rem, 12vw, 13rem); /* height of the sheet's arch crest */
+
+  /* Fixed header height (anchors scroll past it) */
+  --header-h: 5.5rem;
+
+  /* Grain: static SVG noise tinted with --ink (#2F3B2A = 0.184 0.231 0.165 below). Decoration only. */
+  --grain: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .184 0 0 0 0 .231 0 0 0 0 .165 0 0 0 .55 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+
+  /* Motion: one slow cadence (used from pass 4) */
+  --ease-calm: cubic-bezier(0.22, 0.61, 0.36, 1);
+  --dur-calm: 900ms;
+}
+
+@media (max-width: 53.75rem) {
+  :root {
+    --header-h: 4.25rem;
+  }
+}

@@ -1,0 +1,184 @@
+/* Fixed header. Transparent over the hero; a cream backdrop and the small logo
+   fade in (opacity only) once the hero has scrolled past. */
+.site-header {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 50;
+  padding-top: env(safe-area-inset-top, 0px);
+}
+
+.site-header__backdrop {
+  position: absolute;
+  inset: 0;
+  background: var(--cream);
+  box-shadow: 0 1px 0 var(--hairline);
+  opacity: 0;
+  transition: opacity var(--dur-calm) var(--ease-calm);
+}
+
+/* Over the hero once scrolling starts: the hero's own top wash, so the logo slides under it */
+.site-header__backdrop--wash {
+  background: var(--wash-top);
+  box-shadow: none;
+  -webkit-mask-image: linear-gradient(180deg, #000 70%, transparent); /* mask alpha only, not a color */
+  mask-image: linear-gradient(180deg, #000 70%, transparent);
+  transition-duration: 500ms;
+}
+
+.site-header[data-scrolled='true'] .site-header__backdrop--wash,
+.site-header[data-past-hero='true'] .site-header__backdrop:not(.site-header__backdrop--wash) {
+  opacity: 1;
+}
+
+.site-header[data-past-hero='true'] .site-header__backdrop--wash {
+  opacity: 0;
+}
+
+.site-header__inner {
+  position: relative;
+  display: flex;
+  align-items: center;
+  gap: var(--space-6);
+  min-height: var(--header-h);
+}
+
+.site-header__brand {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  transform: translate(-50%, -50%);
+  opacity: 0;
+  visibility: hidden;
+  transition:
+    opacity var(--dur-calm) var(--ease-calm),
+    visibility 0s linear var(--dur-calm);
+}
+
+.site-header[data-past-hero='true'] .site-header__brand {
+  opacity: 1;
+  visibility: visible;
+  transition:
+    opacity var(--dur-calm) var(--ease-calm),
+    visibility 0s;
+}
+
+.site-header__brand img {
+  height: 3.5rem;
+  width: auto;
+}
+
+.site-nav {
+  flex: 1;
+}
+
+.site-nav ul {
+  display: flex;
+  align-items: center;
+  gap: var(--space-6);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.site-nav__end {
+  margin-left: auto;
+}
+
+.site-nav a {
+  font-size: 0.9375rem;
+  font-weight: var(--font-body-medium);
+  letter-spacing: 0.01em;
+  text-decoration: none;
+}
+
+.site-nav a:hover {
+  text-decoration: underline;
+}
+
+.site-header__book {
+  min-height: 2.75rem;
+  padding: 0.6rem 1.4rem;
+  font-size: 0.9375rem;
+}
+
+.site-header__menu {
+  display: none;
+}
+
+@media (max-width: 53.75rem) {
+  .site-header__inner {
+    gap: var(--space-3);
+  }
+
+  .site-header__brand img {
+    height: 2.75rem;
+  }
+
+  .site-header__book {
+    margin-left: auto;
+    min-height: 2.5rem;
+    padding: 0.5rem 1.1rem;
+    font-size: 0.875rem;
+  }
+
+  .site-header__book-rest {
+    display: none;
+  }
+
+  .site-header__menu {
+    display: grid;
+    place-items: center;
+    width: 2.75rem;
+    height: 2.75rem;
+    margin-left: -0.5rem; /* optical: line up the icon with the gutter */
+    padding: 0;
+    border: 0;
+    border-radius: 50%;
+    background: transparent;
+    color: var(--ink);
+    cursor: pointer;
+  }
+
+  .site-header__menu-icon {
+    width: 1.375rem;
+    height: 0.5rem;
+    border-top: 1.5px solid currentColor;
+    border-bottom: 1.5px solid currentColor;
+  }
+
+  .site-nav {
+    position: absolute;
+    top: 100%;
+    left: var(--gutter-left);
+    right: var(--gutter-right);
+    flex: none;
+    margin: 0;
+    padding: var(--space-4) var(--space-5);
+    border-radius: 1.5rem;
+    background: var(--cream);
+    box-shadow: var(--shadow-soft);
+    z-index: 20;
+  }
+
+  .site-nav[data-open='false'] {
+    display: none;
+  }
+
+  .site-nav ul {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 0;
+  }
+
+  .site-nav__end {
+    margin-left: 0;
+  }
+
+  .site-nav a {
+    display: block;
+    padding: var(--space-3) 0;
+    font-size: 1.0625rem;
+  }
+}
