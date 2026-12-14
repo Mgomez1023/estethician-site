@@ -20,8 +20,8 @@ export const serviceGroups = [
     id: 'lash-lifts',
     name: 'Korean lash lifts',
     items: [
-      { id: 'korean-lash-lift', name: 'Korean lash lift', ...ph },
-      { id: 'korean-lash-lift-plus-tint', name: 'Korean lash lift + tint', ...ph}
+      { id: 'korean-lash-lift', name: 'Korean Lash Lift', price: '$95', duration: '60 minutes', description: 'A gentle, innovative treatment that lifts and enhances your natural lashes from the root, creating a soft, beautiful curl and an effortlessly wide-eyed look. Perfect for a naturally polished, low-maintenance finish' },
+      { id: 'korean-lash-lift-plus-tint', name: 'Korean Lash Lift + Tint', price: '$115', duration: '75 minutes', description: 'Enhance your natural lashes with a beautiful lift and rich tint for added curl, depth, and definition. Wake up to effortlessly darker, fuller-looking lashes without the need for mascara'}
     ],
   },
   {
