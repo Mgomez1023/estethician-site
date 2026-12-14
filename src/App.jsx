@@ -5,6 +5,7 @@ import Services from './components/Services.jsx'
 import About from './components/About.jsx'
 import StubSection from './components/StubSection.jsx'
 import Footer from './components/Footer.jsx'
+import DriftSparkles from './components/DriftSparkles.jsx'
 
 export default function App() {
   return (
@@ -14,6 +15,7 @@ export default function App() {
       </a>
       <div id="top">
         <Header />
+        <DriftSparkles />
         <main id="main" tabIndex={-1}>
           <Hero />
           <Intro />

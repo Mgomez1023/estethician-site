@@ -1,4 +1,5 @@
 import ArchFrame from './ArchFrame.jsx'
+import { bookHref } from '../content/site.js'
 
 export default function ServiceCard({ groupName, item, image, seed }) {
   return (
@@ -19,7 +20,7 @@ export default function ServiceCard({ groupName, item, image, seed }) {
           </span>
         </p>
         {/* PLACEHOLDER: opens the booking popup with this service selected (pass 6) */}
-        <a className="pill service-card__book" href="#book" aria-label={`Book ${groupName}: ${item.name}`}>
+        <a className="pill service-card__book" href={bookHref} aria-label={`Book ${groupName}: ${item.name}`}>
           Book
         </a>
       </div>

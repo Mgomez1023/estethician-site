@@ -1,0 +1,90 @@
+/* Page-wide fairy dust after the hero. Fixed layer, transform/opacity only.
+   Hidden and paused while the hero is in view (the hero has its own dust). */
+.drift {
+  position: fixed;
+  inset: 0;
+  z-index: 2; /* above section washes, below the header (50) */
+  overflow: hidden;
+  pointer-events: none;
+  opacity: 0;
+  transition: opacity 1.6s var(--ease-calm);
+}
+
+.drift[data-on='true'] {
+  opacity: 1;
+}
+
+.drift__p {
+  position: absolute;
+  top: 0;
+  left: var(--x);
+  width: var(--s);
+  height: var(--s);
+  margin-left: calc(var(--s) / -2);
+  opacity: var(--o);
+  animation: drift-fall var(--d) linear var(--delay) infinite;
+  animation-play-state: paused;
+}
+
+.drift[data-on='true'] .drift__p {
+  animation-play-state: running;
+}
+
+.drift__p svg {
+  width: 100%;
+  height: 100%;
+  fill: currentColor;
+}
+
+.drift__p--ink {
+  color: var(--ink);
+}
+
+.drift__p--sage {
+  color: var(--sage);
+}
+
+.drift__p--blush {
+  color: var(--blush);
+}
+
+/* Falls from above the viewport to below it with a slow sideways sway */
+@keyframes drift-fall {
+  0% {
+    transform: translate3d(0, -5vh, 0) rotate(0deg);
+  }
+  25% {
+    transform: translate3d(10px, 22vh, 0) rotate(40deg);
+  }
+  50% {
+    transform: translate3d(-6px, 50vh, 0) rotate(90deg);
+  }
+  75% {
+    transform: translate3d(8px, 78vh, 0) rotate(135deg);
+  }
+  100% {
+    transform: translate3d(0, 105vh, 0) rotate(180deg);
+  }
+}
+
+@media (max-width: 53.75rem) {
+  .drift__p--wide {
+    display: none;
+  }
+
+  .drift__p {
+    opacity: calc(var(--o) * 0.6);
+  }
+}
+
+/* Reduced motion: still, scattered in the gutters */
+@media (prefers-reduced-motion: reduce) {
+  .drift {
+    transition: none;
+  }
+
+  .drift__p {
+    animation: none;
+    top: var(--y);
+  }
+}

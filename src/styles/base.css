@@ -6,6 +6,7 @@
 
 html {
   -webkit-text-size-adjust: 100%;
+  scroll-padding-top: var(--header-h);
 }
 
 @media (prefers-reduced-motion: no-preference) {
@@ -105,7 +106,8 @@ a {
   border-radius: var(--radius-pill);
   background: var(--sage-light);
   color: var(--ink);
-  font: 500 1rem/1.2 var(--font-body);
+  font: var(--font-body-medium) 1rem/1.2 var(--font-body);
+  letter-spacing: 0.01em;
   text-decoration: none;
   white-space: nowrap;
   cursor: pointer;

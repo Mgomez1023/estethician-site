@@ -39,7 +39,7 @@
 }
 
 .service-card__title {
-  font-size: var(--text-lg);
+  font-size: 1.75rem; /* Italiana caps (L, M, E) are hard to read at 24px */
 }
 
 .service-card__meta {
