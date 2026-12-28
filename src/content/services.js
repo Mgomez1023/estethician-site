@@ -39,7 +39,7 @@ export const serviceGroups = [
     name: 'Waxing',
     items: [
       { id: 'wax-underarm', name: 'Underarm', price: '$20', duration: '20 minutes', description: 'A quick and effective wax that removes unwanted underarm hair, leaving skin smooth and soft.' },
-      { id: 'wax-lip', name: 'Lip', price: '$10', duration: '10 minutes', description: 'A quick and effective wax that removes unwanted underarm hair, leaving skin smooth and soft.' },
+      { id: 'wax-lip', name: 'Lip', price: '$10', duration: '10 minutes', description: 'A quick and effective wax that removes unwanted upper lip hair, leaving skin smooth and soft.' },
     ],
   },
 ]

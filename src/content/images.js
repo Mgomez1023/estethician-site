@@ -8,17 +8,19 @@ const empty = { src: null, alt: '', position: '50% 50%' }
 export const images = {
   hero: { ...empty, position: '50% 30%' },
   about: { ...empty, position: '50% 25%' },
+  // Keys must match the item ids in services.js, or the photo won't show.
   services: {
-    'tooth-gem-basic': empty,
-    'tooth-gem-model': empty,
-    'tooth-gem-complex': empty,
-    'facial-tier-1': empty,
-    'facial-tier-2': empty,
-    'facial-tier-3': empty,
+    'facial-tier-PP': empty,
+    'facial-tier-C9': empty,
+    'facial-tier-DD': empty,
+    'facial-tier-SP': empty,
     'korean-lash-lift': empty,
+    'korean-lash-lift-plus-tint': empty,
+    'tooth-gem-single': empty,
+    'tooth-gem-double': empty,
+    'tooth-gem-butterfly': empty,
+    'tooth-gem-custom': empty,
     'wax-underarm': empty,
     'wax-lip': empty,
-    'wax-eyebrows': empty,
-    'back-facial': empty,
   },
 }

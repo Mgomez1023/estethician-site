@@ -111,7 +111,7 @@ export default function Hero() {
           <h1 id="hero-title" className="hero__title">
             Personalized skincare that enhances your natural beauty.
           </h1>
-          <p className="hero__line">Facials, Korean lash lifts, waxing, back facials and tooth gems.</p>
+          <p className="hero__line">Facials, Korean lash lifts, waxing and tooth gems.</p>
 
           {/* Goes through bookHref (BOOKING_LIVE switch in content/site.js) */}
           <a className="pill pill--lg hero__book" href={bookHref}>

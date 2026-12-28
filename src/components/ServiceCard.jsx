@@ -1,5 +1,5 @@
 import ArchFrame from './ArchFrame.jsx'
-import { bookHref } from '../content/site.js'
+import { serviceBookHref } from '../content/site.js'
 
 export default function ServiceCard({ groupName, item, image, seed }) {
   return (
@@ -19,8 +19,8 @@ export default function ServiceCard({ groupName, item, image, seed }) {
             {item.duration}
           </span>
         </p>
-        {/* PLACEHOLDER: opens the booking popup with this service selected (pass 6) */}
-        <a className="pill service-card__book" href={bookHref} aria-label={`Book ${groupName}: ${item.name}`}>
+        {/* Opens this service's Acuity link once BOOKING_LIVE is on (content/site.js) */}
+        <a className="pill service-card__book" href={serviceBookHref(item.id)} aria-label={`Book ${groupName}: ${item.name}`}>
           Book
         </a>
       </div>

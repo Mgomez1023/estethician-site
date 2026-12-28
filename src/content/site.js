@@ -13,12 +13,32 @@ export const nav = [
   { href: '#contact', label: 'Contact', end: true },
 ]
 
-// Booking. Every "Book" button on the site uses `bookHref`, so this is the one switch.
-// TODO(booking): once a provider is chosen, set BOOKING_URL and flip BOOKING_LIVE to true
-// (or open the booking popup from pass 6). Until then Book goes to the #book placeholder.
+// Booking. The header and hero buttons use `bookHref`. Service cards use `serviceBookHref`,
+// which opens that service's own Acuity link and falls back to `bookHref` if it has none.
+// TODO(booking): set BOOKING_URL to her main Acuity scheduling page, fill in serviceBookingUrls, and flip BOOKING_LIVE
+// to true. Until then Book goes to the #book placeholder.
 export const BOOKING_LIVE = false
 export const BOOKING_URL = null
 export const bookHref = BOOKING_LIVE && BOOKING_URL ? BOOKING_URL : '#book'
+
+// Acuity: Scheduling Page > Link > Direct links & embedding > pick the appointment type > Copy.
+// Keys match the item ids in services.js.
+export const serviceBookingUrls = {
+  'facial-tier-PP': null,
+  'facial-tier-C9': null,
+  'facial-tier-DD': null,
+  'facial-tier-SP': null,
+  'korean-lash-lift': null,
+  'korean-lash-lift-plus-tint': null,
+  'tooth-gem-single': null,
+  'tooth-gem-double': null,
+  'tooth-gem-butterfly': null,
+  'tooth-gem-custom': null,
+  'wax-underarm': null,
+  'wax-lip': null,
+}
+
+export const serviceBookHref = (id) => (BOOKING_LIVE && serviceBookingUrls[id]) || bookHref
 
 // PLACEHOLDER: contact details not supplied yet.
 export const contact = {
