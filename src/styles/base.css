@@ -99,6 +99,7 @@ a {
    The next item always peeks in, which is the cue to swipe. Used inside .container. */
 @media (max-width: 47.99rem) {
   ul.shelf {
+    position: relative; /* keeps visually-hidden text inside the scroller */
     --edge-left: max(var(--gutter-wide), var(--gutter-left));
     --edge-right: max(var(--gutter-wide), var(--gutter-right));
     display: flex;
