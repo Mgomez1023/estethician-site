@@ -95,6 +95,32 @@ a {
   font-size: var(--text-md);
 }
 
+/* Swipe shelf for small screens: a row that runs to the screen edges and snaps.
+   The next item always peeks in, which is the cue to swipe. Used inside .container. */
+@media (max-width: 47.99rem) {
+  ul.shelf {
+    --edge-left: max(var(--gutter-wide), var(--gutter-left));
+    --edge-right: max(var(--gutter-wide), var(--gutter-right));
+    display: flex;
+    overflow-x: auto;
+    overscroll-behavior-x: contain;
+    scroll-snap-type: x mandatory;
+    scroll-padding-inline: var(--edge-left);
+    margin-inline: calc(-1 * var(--edge-left)) calc(-1 * var(--edge-right));
+    padding-inline: var(--edge-left) var(--edge-right);
+    scrollbar-width: none;
+  }
+
+  .shelf::-webkit-scrollbar {
+    display: none;
+  }
+
+  ul.shelf > li {
+    flex: 0 0 auto;
+    scroll-snap-align: start;
+  }
+}
+
 /* Buttons: sage-light pill, ink label (7.9:1) */
 .pill {
   display: inline-flex;

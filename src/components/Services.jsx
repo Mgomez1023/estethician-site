@@ -28,7 +28,7 @@ export default function Services() {
                 </h3>
                 {group.note && <p className="placeholder-note">{group.note}</p>}
               </div>
-              <ul className="service-grid" role="list">
+              <ul className="service-grid shelf" role="list">
                 {group.items.map((item, i) => (
                   <li key={item.id}>
                     <ServiceCard

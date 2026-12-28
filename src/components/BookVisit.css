@@ -40,3 +40,36 @@
     grid-template-columns: minmax(0, 4fr) minmax(0, 7fr);
   }
 }
+
+/* Phones: the three moods stand side by side as small arches */
+@media (max-width: 47.99rem) {
+  .book__styles {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: var(--space-2);
+  }
+
+  .book__styles li {
+    grid-template-columns: 1fr;
+    align-content: start;
+    gap: var(--space-2);
+    padding: 3.75rem var(--space-2) var(--space-5);
+    border-top: 0;
+    border-radius: var(--radius-arch);
+    background: linear-gradient(180deg, var(--wash-top), var(--wash-soft));
+    text-align: center;
+  }
+
+  .book__styles li:nth-child(even) {
+    background: linear-gradient(180deg, color-mix(in srgb, var(--blush) 38%, var(--cream)), var(--wash-soft));
+  }
+
+  .book__style {
+    font-size: clamp(1.125rem, 5.4vw, 1.5rem);
+    white-space: nowrap;
+  }
+
+  .book__styles p {
+    font-size: 1rem;
+    line-height: 1.4;
+  }
+}

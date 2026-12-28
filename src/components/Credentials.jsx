@@ -1,7 +1,8 @@
 import { credentials } from '../content/sections.js'
 import './Credentials.css'
 
-// A colonnade: one arch per course, standing on a shared floor line. Rows on small screens.
+// A colonnade: one arch per course, standing on a shared floor line.
+// Phones get the same arches as a swipe shelf.
 export default function Credentials() {
   return (
     <section id="credentials" className="credentials section" aria-labelledby="credentials-title">
@@ -14,7 +15,7 @@ export default function Credentials() {
             I’m an esthetics student working toward my Illinois license. These are the courses I’ve completed so far.
           </p>
         </header>
-        <ul className="colonnade" role="list">
+        <ul className="colonnade shelf" role="list">
           {credentials.map((c) => (
             <li key={c.id} className="colonnade__arch">
               <h3 className="colonnade__title">{c.title}</h3>

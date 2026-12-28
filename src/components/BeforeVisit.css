@@ -43,7 +43,62 @@
   gap: var(--space-2);
 }
 
-@media (min-width: 40rem) {
+.before__picker {
+  display: none;
+}
+
+@media (max-width: 47.99rem) {
+  .before__row {
+    gap: var(--space-5);
+  }
+
+  .before__picker {
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--space-2);
+  }
+
+  .before__pick {
+    padding-inline: 1.15rem;
+    background: transparent;
+    box-shadow: inset 0 0 0 1px var(--sage);
+  }
+
+  .before__pick[aria-pressed='true'] {
+    background: var(--sage-light);
+  }
+
+  .before__prep li[data-off] {
+    display: none;
+  }
+
+  /* The picked treatment reads first, the every-visit note after it */
+  .before__prep li:first-child {
+    order: 1;
+  }
+
+  .before__prep li:not(:first-child) {
+    border-top: 0;
+    padding-top: var(--space-3);
+  }
+
+  .before__policies {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: var(--space-6) var(--space-5);
+    margin-top: var(--space-5);
+  }
+
+  .before__policies .before__label {
+    font-size: 1.3125rem;
+  }
+
+  .before__policies p {
+    font-size: 1rem;
+    line-height: 1.5;
+  }
+}
+
+@media (min-width: 48rem) {
   .before__policies {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
