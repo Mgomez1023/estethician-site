@@ -8,7 +8,7 @@ export const serviceGroups = [
   {
     id: 'facials',
     name: 'Facials',
-    note: '[PLACEHOLDER] Three to four tiers. Names and details coming.',
+    note: '',
     items: [
       { id: 'facial-tier-PP', name: 'Pixie Perfect', price: '$115', duration: '75 minutes', description: 'Our signature anti-aging facial designed to refresh, firm, and rejuvenate the skin. Featuring nourishing Korean skincare, targeted serums, and age-supporting ingredients for a youthful glow.' },
       { id: 'facial-tier-C9', name: 'Cloud 9', price: '$95', duration: '60 minutes', description: 'A dreamy, calming facial for sensitive, stressed, or irritated skin. Focuses on soothing, barrier support, and restoring comfort with gentle Korean skincare.' },
