@@ -30,3 +30,9 @@
     width: min(100%, 18rem);
   }
 }
+
+/* Her vision statement, set apart from the story by a hairline */
+.about__vision {
+  padding-top: var(--space-5);
+  border-top: 1px solid var(--hairline);
+}

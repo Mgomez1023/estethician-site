@@ -3,7 +3,9 @@ import Hero from './components/Hero.jsx'
 import Intro from './components/Intro.jsx'
 import Services from './components/Services.jsx'
 import About from './components/About.jsx'
-import StubSection from './components/StubSection.jsx'
+import Credentials from './components/Credentials.jsx'
+import BeforeVisit from './components/BeforeVisit.jsx'
+import BookVisit from './components/BookVisit.jsx'
 import Footer from './components/Footer.jsx'
 import DriftSparkles from './components/DriftSparkles.jsx'
 
@@ -21,18 +23,9 @@ export default function App() {
           <Intro />
           <Services />
           <About />
-          <StubSection
-            id="credentials"
-            title="Credentials"
-            note="[PLACEHOLDER: courses completed, as text. Dates to confirm.]"
-          />
-          <StubSection
-            id="before-your-visit"
-            title="Before your visit"
-            note="[PLACEHOLDER: her booking policies and prep steps]"
-          />
-          {/* PLACEHOLDER target for Book links until the booking popup exists (pass 6) */}
-          <StubSection id="book" title="Book a visit" note="[PLACEHOLDER: booking popup comes later]" />
+          <Credentials />
+          <BeforeVisit />
+          <BookVisit />
         </main>
       </div>
       <Footer />
